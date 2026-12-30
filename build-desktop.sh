@@ -276,7 +276,7 @@ build_libs_innerspace()  { gnustep_app libs-innerspace; }
 build_apps_settings()    { gnustep_app apps-settings; }
 # Japanese input (nextbsd/nextbsd#903): NBInputMethod.bundle, its Dock extra
 # and its settings app, without the conversion engines, which are a package
-# of their own. GlobalDefaults/NBInputMethod.plist loads the bundle.
+# of their own. Each user turns it on for themselves.
 build_japanese_input()   { gnustep_app japanese-input; }
 build_apps_software()    { gnustep_app apps-software; }
 build_apps_installer()   { gnustep_app apps-installer; }
